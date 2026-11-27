@@ -1,0 +1,20 @@
+2026-11-26 04:24:23,351 INFO    MainThread:19507 [wandb_setup.py:_flush():81] Current SDK version is 0.28.1
+2026-11-26 04:24:23,352 INFO    MainThread:19507 [wandb_setup.py:_flush():81] Configure stats pid to 19507
+2026-11-26 04:24:23,352 INFO    MainThread:19507 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-11-26 04:24:23,353 INFO    MainThread:19507 [wandb_init.py:setup_run_log_directory():729] Logging user logs to /content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2/wandb/run-20261126_042423-cnv3w9q3/logs/debug.log
+2026-11-26 04:24:23,354 INFO    MainThread:19507 [wandb_init.py:setup_run_log_directory():730] Logging internal logs to /content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2/wandb/run-20261126_042423-cnv3w9q3/logs/debug-internal.log
+2026-11-26 04:24:23,354 INFO    MainThread:19507 [wandb_init.py:init():772] calling init triggers
+2026-11-26 04:24:23,354 INFO    MainThread:19507 [wandb_init.py:init():777] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-11-26 04:24:23,354 INFO    MainThread:19507 [wandb_init.py:init():820] starting backend
+2026-11-26 04:24:23,355 INFO    MainThread:19507 [wandb_init.py:init():826] Connected to an existing wandb-core service via WANDB_SERVICE
+2026-11-26 04:24:23,355 INFO    MainThread:19507 [wandb_init.py:init():835] sending inform_init request
+2026-11-26 04:24:23,381 INFO    MainThread:19507 [wandb_init.py:init():840] backend started and connected
+2026-11-26 04:24:23,402 INFO    MainThread:19507 [wandb_init.py:init():910] updated telemetry
+2026-11-26 04:24:23,409 INFO    MainThread:19507 [wandb_init.py:init():933] communicating run to backend with 90.0 second timeout
+2026-11-26 04:24:23,997 INFO    MainThread:19507 [wandb_init.py:init():978] starting run threads in backend
+2026-11-26 04:24:24,573 INFO    MainThread:19507 [wandb_run.py:_console_start():2621] atexit reg
+2026-11-26 04:24:24,574 INFO    MainThread:19507 [wandb_run.py:_redirect():2471] redirect: wrap_raw
+2026-11-26 04:24:24,577 INFO    MainThread:19507 [wandb_run.py:_redirect():2540] Wrapping output streams.
+2026-11-26 04:24:24,578 INFO    MainThread:19507 [wandb_run.py:_redirect():2563] Redirects installed.
+2026-11-26 04:24:24,581 INFO    MainThread:19507 [wandb_init.py:init():1016] run started, returning control to user process

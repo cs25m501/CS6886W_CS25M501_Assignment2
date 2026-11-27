@@ -1,0 +1,65 @@
+Pruning used : Prune Ratio : 0.9
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+Epoch 0 - Train_Loss: 2.1682 , Train_acc: 22.99, Test_acc : 33.93
+Epoch 1 - Train_Loss: 1.8567 , Train_acc: 36.556, Test_acc : 35.94
+Epoch 2 - Train_Loss: 1.7137 , Train_acc: 44.178, Test_acc : 53.85
+Epoch 3 - Train_Loss: 1.6523 , Train_acc: 47.258, Test_acc : 54.88
+Epoch 4 - Train_Loss: 1.6118 , Train_acc: 49.334, Test_acc : 52.21
+Epoch 5 - Train_Loss: 1.5850 , Train_acc: 50.478, Test_acc : 60.59
+Epoch 6 - Train_Loss: 1.5613 , Train_acc: 51.648, Test_acc : 54.64
+Epoch 7 - Train_Loss: 1.5436 , Train_acc: 52.654, Test_acc : 62.21
+Epoch 8 - Train_Loss: 1.5284 , Train_acc: 53.656, Test_acc : 66.53
+Epoch 9 - Train_Loss: 1.5166 , Train_acc: 54.232, Test_acc : 64.11
+Pruned 25% weights of prune ratio
+Epoch 10 - Train_Loss: 1.5048 , Train_acc: 54.818, Test_acc : 62.62
+Epoch 11 - Train_Loss: 1.4977 , Train_acc: 55.328, Test_acc : 58.96
+Epoch 12 - Train_Loss: 1.5016 , Train_acc: 54.808, Test_acc : 66.58
+Epoch 13 - Train_Loss: 1.4942 , Train_acc: 55.284, Test_acc : 63.34
+Epoch 14 - Train_Loss: 1.4983 , Train_acc: 55.338, Test_acc : 67.85
+Epoch 15 - Train_Loss: 1.4896 , Train_acc: 55.404, Test_acc : 61.12
+Epoch 16 - Train_Loss: 1.4947 , Train_acc: 55.482, Test_acc : 60.29
+Epoch 17 - Train_Loss: 1.4906 , Train_acc: 55.57, Test_acc : 66.0
+Epoch 18 - Train_Loss: 1.4911 , Train_acc: 55.384, Test_acc : 67.54
+Epoch 19 - Train_Loss: 1.4991 , Train_acc: 54.872, Test_acc : 65.66
+Pruned 50% weights of prune ratio
+Epoch 20 - Train_Loss: 1.4972 , Train_acc: 55.262, Test_acc : 60.06
+Epoch 21 - Train_Loss: 1.4971 , Train_acc: 55.002, Test_acc : 63.57
+Epoch 22 - Train_Loss: 1.5052 , Train_acc: 54.644, Test_acc : 61.77
+Epoch 23 - Train_Loss: 1.5041 , Train_acc: 54.846, Test_acc : 60.65
+Epoch 24 - Train_Loss: 1.5045 , Train_acc: 54.956, Test_acc : 54.52
+Epoch 25 - Train_Loss: 1.5090 , Train_acc: 54.568, Test_acc : 52.36
+Epoch 26 - Train_Loss: 1.5027 , Train_acc: 54.898, Test_acc : 55.96
+Epoch 27 - Train_Loss: 1.5032 , Train_acc: 54.85, Test_acc : 54.19
+Epoch 28 - Train_Loss: 1.5058 , Train_acc: 54.818, Test_acc : 62.97
+Epoch 29 - Train_Loss: 1.5024 , Train_acc: 54.978, Test_acc : 62.12
+Pruned 75% weights of prune ratio
+Epoch 30 - Train_Loss: 1.5035 , Train_acc: 55.04, Test_acc : 68.36
+Epoch 31 - Train_Loss: 1.5079 , Train_acc: 54.856, Test_acc : 66.82
+Epoch 32 - Train_Loss: 1.5035 , Train_acc: 54.888, Test_acc : 63.97
+Epoch 33 - Train_Loss: 1.5061 , Train_acc: 54.91, Test_acc : 59.06
+Epoch 34 - Train_Loss: 1.5076 , Train_acc: 54.644, Test_acc : 61.01
+Epoch 35 - Train_Loss: 1.5062 , Train_acc: 54.632, Test_acc : 63.74
+Epoch 36 - Train_Loss: 1.5135 , Train_acc: 54.528, Test_acc : 64.69
+Epoch 37 - Train_Loss: 1.5080 , Train_acc: 54.538, Test_acc : 63.83
+Epoch 38 - Train_Loss: 1.5098 , Train_acc: 54.454, Test_acc : 62.55
+Epoch 39 - Train_Loss: 1.5105 , Train_acc: 54.524, Test_acc : 61.68
+Pruned 100% weights of prune ratio
+Epoch 40 - Train_Loss: 1.5150 , Train_acc: 54.386, Test_acc : 52.3
+Epoch 41 - Train_Loss: 1.5228 , Train_acc: 54.106, Test_acc : 64.78
+Epoch 42 - Train_Loss: 1.5113 , Train_acc: 54.514, Test_acc : 56.77
+Epoch 43 - Train_Loss: 1.5202 , Train_acc: 54.12, Test_acc : 64.44
+Epoch 44 - Train_Loss: 1.5218 , Train_acc: 54.094, Test_acc : 58.5
+Freezed all pruning
+Epoch 45 - Train_Loss: 1.5228 , Train_acc: 53.996, Test_acc : 63.09
+Epoch 46 - Train_Loss: 1.5283 , Train_acc: 53.7, Test_acc : 62.38
+Epoch 47 - Train_Loss: 1.5270 , Train_acc: 53.894, Test_acc : 60.59
+Epoch 48 - Train_Loss: 1.5243 , Train_acc: 54.06, Test_acc : 61.42
+Epoch 49 - Train_Loss: 1.5300 , Train_acc: 53.618, Test_acc : 64.41
+
+=== Pruning Summary ===
+FP32 Size: 8.47 MB
+Compressed Size: 0.84 MB
+Document Overhead Size: 275320.0 Bytes
+Compression Ratio total: 7.68x
+============================

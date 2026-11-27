@@ -1,0 +1,1130 @@
+{"time":"2026-11-26T03:23:13.071610242Z","level":"INFO","msg":"wandb-core"}
+{"time":"2026-11-26T03:23:13.072564433Z","level":"INFO","msg":"stream: starting","core version":"0.28.1"}
+{"time":"2026-11-26T03:23:13.086619901Z","level":"INFO","msg":"stream: created new stream","id":"hxzqxtm4"}
+{"time":"2026-11-26T03:23:13.086990987Z","level":"INFO","msg":"handler: started"}
+{"time":"2026-11-26T03:23:13.092519947Z","level":"INFO","msg":"stream: started"}
+{"time":"2026-11-26T03:23:13.092550874Z","level":"INFO","msg":"writer: started","stream_id":"hxzqxtm4"}
+{"time":"2026-11-26T03:23:13.092603855Z","level":"INFO","msg":"sender: started"}
+{"time":"2026-11-26T03:23:14.209172994Z","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":1}
+{"time":"2026-11-26T03:23:14.334344127Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:23:29.210022529Z","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":0,"events_lines":2,"console_offset":1,"console_lines":2,"uploaded_len":2}
+{"time":"2026-11-26T03:23:29.335459886Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:23:44.209765875Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":2,"events_lines":2}
+{"time":"2026-11-26T03:23:44.320328934Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:23:59.209250767Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":4,"events_lines":2}
+{"time":"2026-11-26T03:23:59.313469122Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:24:14.20921392Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":6,"events_lines":2}
+{"time":"2026-11-26T03:24:14.346295418Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:24:29.209744045Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":0,"history_lines":1,"events_offset":8,"events_lines":2,"console_offset":3,"console_lines":1}
+{"time":"2026-11-26T03:24:29.328355055Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:24:44.209525853Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":10,"events_lines":2}
+{"time":"2026-11-26T03:24:44.325308917Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:24:59.21119236Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":12,"events_lines":2}
+{"time":"2026-11-26T03:24:59.331273395Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:25:14.209238761Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":14,"events_lines":2}
+{"time":"2026-11-26T03:25:14.344647524Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:25:29.209952314Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":16,"events_lines":2}
+{"time":"2026-11-26T03:25:29.325561324Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:25:44.209914097Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":1,"history_lines":1,"events_offset":18,"events_lines":2,"console_offset":4,"console_lines":1}
+{"time":"2026-11-26T03:25:44.333261326Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:25:59.210025383Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":20,"events_lines":2}
+{"time":"2026-11-26T03:25:59.319794575Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:26:14.21023466Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":22,"events_lines":2}
+{"time":"2026-11-26T03:26:14.323316792Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:26:29.210153547Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":24,"events_lines":2}
+{"time":"2026-11-26T03:26:29.357855083Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:26:44.20941175Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":26,"events_lines":2}
+{"time":"2026-11-26T03:26:44.327387422Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:26:59.210307366Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":2,"history_lines":1,"events_offset":28,"events_lines":2,"console_offset":5,"console_lines":1}
+{"time":"2026-11-26T03:26:59.318253935Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:27:14.209809919Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":30,"events_lines":2}
+{"time":"2026-11-26T03:27:14.330401574Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:27:29.210138246Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":32,"events_lines":2}
+{"time":"2026-11-26T03:27:29.326934887Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:27:44.209226811Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":34,"events_lines":2}
+{"time":"2026-11-26T03:27:44.321289675Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:27:59.209250509Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":36,"events_lines":2}
+{"time":"2026-11-26T03:27:59.336672881Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:28:14.209445084Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":3,"history_lines":1,"events_offset":38,"events_lines":2,"console_offset":6,"console_lines":1}
+{"time":"2026-11-26T03:28:14.330372953Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:28:29.209211942Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":40,"events_lines":2}
+{"time":"2026-11-26T03:28:29.363006891Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:28:44.211106053Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":42,"events_lines":2}
+{"time":"2026-11-26T03:28:44.333351596Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:28:59.209194033Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":44,"events_lines":2}
+{"time":"2026-11-26T03:28:59.300863602Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:29:14.210144956Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":4,"history_lines":1,"events_offset":46,"events_lines":2,"console_offset":7,"console_lines":1}
+{"time":"2026-11-26T03:29:14.332580685Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:29:29.209226504Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":48,"events_lines":2}
+{"time":"2026-11-26T03:29:29.333476828Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:29:44.20924864Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":50,"events_lines":2}
+{"time":"2026-11-26T03:29:44.329747616Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:29:59.210048743Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":52,"events_lines":2}
+{"time":"2026-11-26T03:29:59.328628591Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:30:14.209251277Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":54,"events_lines":2}
+{"time":"2026-11-26T03:30:14.334585659Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:30:29.210387983Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":5,"history_lines":1,"events_offset":56,"events_lines":2,"console_offset":8,"console_lines":1}
+{"time":"2026-11-26T03:30:29.327298825Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:30:44.212123777Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":58,"events_lines":2}
+{"time":"2026-11-26T03:30:44.348218932Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:30:59.211098151Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":60,"events_lines":2}
+{"time":"2026-11-26T03:30:59.325238605Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:31:14.21009491Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":62,"events_lines":2}
+{"time":"2026-11-26T03:31:14.320273714Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:31:29.210104748Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":64,"events_lines":2}
+{"time":"2026-11-26T03:31:29.334255595Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:31:44.209505535Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":6,"history_lines":1,"events_offset":66,"events_lines":2,"console_offset":9,"console_lines":1}
+{"time":"2026-11-26T03:31:44.394604321Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:31:59.209360153Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":68,"events_lines":2}
+{"time":"2026-11-26T03:31:59.324664734Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:32:14.209828999Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":70,"events_lines":2}
+{"time":"2026-11-26T03:32:14.333790551Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:32:29.210198965Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":72,"events_lines":2}
+{"time":"2026-11-26T03:32:29.337325265Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:32:44.210069046Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":74,"events_lines":2}
+{"time":"2026-11-26T03:32:44.323270141Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:32:59.209597602Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":7,"history_lines":1,"events_offset":76,"events_lines":2,"console_offset":10,"console_lines":1}
+{"time":"2026-11-26T03:32:59.335586702Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:33:14.210051255Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":78,"events_lines":2}
+{"time":"2026-11-26T03:33:14.339527746Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:33:29.209449497Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":80,"events_lines":2}
+{"time":"2026-11-26T03:33:29.336284795Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:33:44.21011149Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":82,"events_lines":2}
+{"time":"2026-11-26T03:33:44.350228487Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:33:59.213115501Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":84,"events_lines":2}
+{"time":"2026-11-26T03:33:59.341202499Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:34:14.2106752Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":8,"history_lines":1,"events_offset":86,"events_lines":2,"console_offset":11,"console_lines":1}
+{"time":"2026-11-26T03:34:14.332981832Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:34:29.209445818Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":88,"events_lines":2}
+{"time":"2026-11-26T03:34:29.318533567Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:34:44.209404664Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":90,"events_lines":2}
+{"time":"2026-11-26T03:34:44.32477179Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:34:59.210007709Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":92,"events_lines":2}
+{"time":"2026-11-26T03:34:59.32026239Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:35:14.209226815Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":94,"events_lines":2}
+{"time":"2026-11-26T03:35:14.309083238Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:35:29.209812207Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":9,"history_lines":1,"events_offset":96,"events_lines":2,"console_offset":12,"console_lines":1}
+{"time":"2026-11-26T03:35:29.324307882Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:35:44.209808951Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":98,"events_lines":2}
+{"time":"2026-11-26T03:35:44.328571026Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:35:59.209209906Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":100,"events_lines":2}
+{"time":"2026-11-26T03:35:59.315574445Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:36:14.209224407Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":102,"events_lines":2}
+{"time":"2026-11-26T03:36:14.322881627Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:36:29.209529796Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":10,"history_lines":1,"events_offset":104,"events_lines":2,"console_offset":13,"console_lines":1}
+{"time":"2026-11-26T03:36:29.31410624Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:36:44.209511717Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":106,"events_lines":2}
+{"time":"2026-11-26T03:36:44.33160746Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:36:59.211069731Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":108,"events_lines":2}
+{"time":"2026-11-26T03:36:59.328656374Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:37:14.211097674Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":110,"events_lines":2}
+{"time":"2026-11-26T03:37:14.326557878Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:37:29.214091021Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":112,"events_lines":2}
+{"time":"2026-11-26T03:37:29.338216148Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:37:44.21033399Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":11,"history_lines":1,"events_offset":114,"events_lines":2,"console_offset":14,"console_lines":1}
+{"time":"2026-11-26T03:37:44.344134602Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:37:59.210092431Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":116,"events_lines":2}
+{"time":"2026-11-26T03:37:59.323439209Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:38:14.209584882Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":118,"events_lines":2}
+{"time":"2026-11-26T03:38:14.321222489Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:38:29.209913341Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":120,"events_lines":2}
+{"time":"2026-11-26T03:38:29.331360216Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:38:44.209548558Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":122,"events_lines":2}
+{"time":"2026-11-26T03:38:44.330117933Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:38:59.210294661Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":12,"history_lines":1,"events_offset":124,"events_lines":2,"console_offset":15,"console_lines":1}
+{"time":"2026-11-26T03:38:59.335714335Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:39:14.209587013Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":126,"events_lines":2}
+{"time":"2026-11-26T03:39:14.318778112Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:39:29.20937538Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":128,"events_lines":2}
+{"time":"2026-11-26T03:39:29.329343646Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:39:44.210285167Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":130,"events_lines":2}
+{"time":"2026-11-26T03:39:44.322128694Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:39:59.209836924Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":132,"events_lines":2}
+{"time":"2026-11-26T03:39:59.327287837Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:40:14.213196093Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":13,"history_lines":1,"events_offset":134,"events_lines":2,"console_offset":16,"console_lines":1}
+{"time":"2026-11-26T03:40:14.333374511Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:40:29.211151695Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":136,"events_lines":2}
+{"time":"2026-11-26T03:40:29.342550054Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:40:44.214119861Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":138,"events_lines":2}
+{"time":"2026-11-26T03:40:44.364258137Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:40:59.210016873Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":140,"events_lines":2}
+{"time":"2026-11-26T03:40:59.332787458Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:41:14.209439292Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":142,"events_lines":2}
+{"time":"2026-11-26T03:41:14.326658042Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:41:29.210081735Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":14,"history_lines":1,"events_offset":144,"events_lines":2,"console_offset":17,"console_lines":1}
+{"time":"2026-11-26T03:41:29.321172565Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:41:44.21020189Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":146,"events_lines":2}
+{"time":"2026-11-26T03:41:44.332078397Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:41:59.21317431Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":148,"events_lines":2}
+{"time":"2026-11-26T03:41:59.326284632Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:42:14.209871612Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":150,"events_lines":2}
+{"time":"2026-11-26T03:42:14.334241939Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:42:29.210041876Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":152,"events_lines":2}
+{"time":"2026-11-26T03:42:29.330260566Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:42:44.20976789Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":15,"history_lines":1,"events_offset":154,"events_lines":2,"console_offset":18,"console_lines":1}
+{"time":"2026-11-26T03:42:44.331080252Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:42:59.209204154Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":156,"events_lines":2}
+{"time":"2026-11-26T03:42:59.33627001Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:43:14.209206144Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":158,"events_lines":2}
+{"time":"2026-11-26T03:43:14.343029757Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:43:29.209237023Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":160,"events_lines":2}
+{"time":"2026-11-26T03:43:29.369219074Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:43:44.209625782Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":16,"history_lines":1,"events_offset":162,"events_lines":2,"console_offset":19,"console_lines":1}
+{"time":"2026-11-26T03:43:44.353793843Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:43:59.209651791Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":164,"events_lines":2}
+{"time":"2026-11-26T03:43:59.337657825Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:44:14.210120422Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":166,"events_lines":2}
+{"time":"2026-11-26T03:44:14.379008876Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:44:29.209650061Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":168,"events_lines":2}
+{"time":"2026-11-26T03:44:29.336677572Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:44:44.209233411Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":170,"events_lines":2}
+{"time":"2026-11-26T03:44:44.326184917Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:44:59.209788518Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":17,"history_lines":1,"events_offset":172,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-11-26T03:44:59.335291978Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:45:14.209496494Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":174,"events_lines":2}
+{"time":"2026-11-26T03:45:14.35766482Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:45:29.209278003Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":176,"events_lines":2}
+{"time":"2026-11-26T03:45:29.39528883Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:45:44.210282859Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":178,"events_lines":2}
+{"time":"2026-11-26T03:45:44.387225354Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:45:59.210207296Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":180,"events_lines":2}
+{"time":"2026-11-26T03:45:59.441712796Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:46:14.209282432Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":18,"history_lines":1,"events_offset":182,"events_lines":2,"console_offset":21,"console_lines":1}
+{"time":"2026-11-26T03:46:14.367902292Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:46:29.209189323Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":184,"events_lines":2}
+{"time":"2026-11-26T03:46:29.355207198Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:46:44.210135031Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":186,"events_lines":2}
+{"time":"2026-11-26T03:46:44.338674177Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:46:59.209404709Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":188,"events_lines":2}
+{"time":"2026-11-26T03:46:59.375602497Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:47:14.20972829Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":190,"events_lines":2}
+{"time":"2026-11-26T03:47:14.322743933Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:47:29.209922353Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":19,"history_lines":1,"events_offset":192,"events_lines":2,"console_offset":22,"console_lines":1}
+{"time":"2026-11-26T03:47:29.346228014Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:47:44.209423537Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":194,"events_lines":2}
+{"time":"2026-11-26T03:47:44.333244274Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:47:59.21017908Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":196,"events_lines":2}
+{"time":"2026-11-26T03:47:59.333002073Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:48:14.21004531Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":198,"events_lines":2}
+{"time":"2026-11-26T03:48:14.317183982Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:48:29.213830925Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":200,"events_lines":2}
+{"time":"2026-11-26T03:48:29.342180691Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:48:44.209639704Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":20,"history_lines":1,"events_offset":202,"events_lines":2,"console_offset":23,"console_lines":1}
+{"time":"2026-11-26T03:48:44.333275954Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:48:59.209955208Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":204,"events_lines":2}
+{"time":"2026-11-26T03:48:59.326407097Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:49:14.212097468Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":206,"events_lines":2}
+{"time":"2026-11-26T03:49:14.32971005Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:49:29.210227173Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":208,"events_lines":2}
+{"time":"2026-11-26T03:49:29.33314584Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:49:44.209280145Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":21,"history_lines":1,"events_offset":210,"events_lines":2,"console_offset":24,"console_lines":1}
+{"time":"2026-11-26T03:49:44.340888485Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:49:59.209356827Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":212,"events_lines":2}
+{"time":"2026-11-26T03:49:59.315932169Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:50:14.209608428Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":214,"events_lines":2}
+{"time":"2026-11-26T03:50:14.30450511Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:50:29.209694841Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":216,"events_lines":2}
+{"time":"2026-11-26T03:50:29.327905051Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:50:44.209219885Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":218,"events_lines":2}
+{"time":"2026-11-26T03:50:44.339090468Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:50:59.211168049Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":22,"history_lines":1,"events_offset":220,"events_lines":2,"console_offset":25,"console_lines":1}
+{"time":"2026-11-26T03:50:59.351700436Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:51:14.20944461Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":222,"events_lines":2}
+{"time":"2026-11-26T03:51:14.395920983Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:51:29.210082386Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":224,"events_lines":2}
+{"time":"2026-11-26T03:51:29.329558866Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:51:44.209942008Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":226,"events_lines":2}
+{"time":"2026-11-26T03:51:44.30967149Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:51:59.209496278Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":228,"events_lines":2}
+{"time":"2026-11-26T03:51:59.335488131Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:52:14.210040942Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":23,"history_lines":1,"events_offset":230,"events_lines":2,"console_offset":26,"console_lines":1}
+{"time":"2026-11-26T03:52:14.327717226Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:52:29.210079492Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":232,"events_lines":2}
+{"time":"2026-11-26T03:52:29.344151973Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:52:44.20984099Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":234,"events_lines":2}
+{"time":"2026-11-26T03:52:44.328247756Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:52:59.20922022Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":236,"events_lines":2}
+{"time":"2026-11-26T03:52:59.341633715Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:53:14.209224435Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":238,"events_lines":2}
+{"time":"2026-11-26T03:53:14.33242797Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:53:29.209250645Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":24,"history_lines":1,"events_offset":240,"events_lines":2,"console_offset":27,"console_lines":1}
+{"time":"2026-11-26T03:53:29.338500276Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:53:44.210120266Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":242,"events_lines":2}
+{"time":"2026-11-26T03:53:44.320804019Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:53:59.209232682Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":244,"events_lines":2}
+{"time":"2026-11-26T03:53:59.318174649Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:54:14.210042104Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":246,"events_lines":2}
+{"time":"2026-11-26T03:54:14.330134634Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:54:29.209988139Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":248,"events_lines":2}
+{"time":"2026-11-26T03:54:29.330236743Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:54:44.212151049Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":25,"history_lines":1,"events_offset":250,"events_lines":2,"console_offset":28,"console_lines":1}
+{"time":"2026-11-26T03:54:44.321569827Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:54:59.210087065Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":252,"events_lines":2}
+{"time":"2026-11-26T03:54:59.328048559Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:55:14.209890219Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":254,"events_lines":2}
+{"time":"2026-11-26T03:55:14.321115098Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:55:29.209852556Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":256,"events_lines":2}
+{"time":"2026-11-26T03:55:29.329369497Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:55:44.210178532Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":26,"history_lines":1,"events_offset":258,"events_lines":2,"console_offset":29,"console_lines":1}
+{"time":"2026-11-26T03:55:44.331397157Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:55:59.212086835Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":260,"events_lines":2}
+{"time":"2026-11-26T03:55:59.326993223Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:56:14.20965167Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":262,"events_lines":2}
+{"time":"2026-11-26T03:56:14.32289939Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:56:29.20987532Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":264,"events_lines":2}
+{"time":"2026-11-26T03:56:29.324183801Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:56:44.20954413Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":266,"events_lines":2}
+{"time":"2026-11-26T03:56:44.324886589Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:56:59.210208946Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":27,"history_lines":1,"events_offset":268,"events_lines":2,"console_offset":30,"console_lines":1}
+{"time":"2026-11-26T03:56:59.326125032Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:57:14.210204791Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":270,"events_lines":2}
+{"time":"2026-11-26T03:57:14.318876538Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:57:29.209726492Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":272,"events_lines":2}
+{"time":"2026-11-26T03:57:29.344675017Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:57:44.210158629Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":274,"events_lines":2}
+{"time":"2026-11-26T03:57:44.331240711Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:57:59.209261035Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":276,"events_lines":2}
+{"time":"2026-11-26T03:57:59.323139359Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:58:14.209310197Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":28,"history_lines":1,"events_offset":278,"events_lines":2,"console_offset":31,"console_lines":1}
+{"time":"2026-11-26T03:58:14.342435836Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:58:29.210068035Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":280,"events_lines":2}
+{"time":"2026-11-26T03:58:29.324937411Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:58:44.21071847Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":282,"events_lines":2}
+{"time":"2026-11-26T03:58:44.313851209Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:58:59.210095357Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":284,"events_lines":2}
+{"time":"2026-11-26T03:58:59.324153255Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:59:14.209753776Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":286,"events_lines":2}
+{"time":"2026-11-26T03:59:14.33723004Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:59:29.209844328Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":29,"history_lines":1,"events_offset":288,"events_lines":2,"console_offset":32,"console_lines":1}
+{"time":"2026-11-26T03:59:29.355777992Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:59:44.209773401Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":290,"events_lines":2}
+{"time":"2026-11-26T03:59:44.334492287Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T03:59:59.209909927Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":292,"events_lines":2}
+{"time":"2026-11-26T03:59:59.349629085Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:00:14.210007741Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":294,"events_lines":2}
+{"time":"2026-11-26T04:00:14.344095057Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:00:29.20972964Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":296,"events_lines":2}
+{"time":"2026-11-26T04:00:29.335341991Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:00:44.209298296Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":30,"history_lines":1,"events_offset":298,"events_lines":2,"console_offset":33,"console_lines":1}
+{"time":"2026-11-26T04:00:44.326178885Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:00:59.210120729Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":300,"events_lines":2}
+{"time":"2026-11-26T04:00:59.344198676Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:01:14.212084048Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":302,"events_lines":2}
+{"time":"2026-11-26T04:01:14.333873991Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:01:29.20989478Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":304,"events_lines":2}
+{"time":"2026-11-26T04:01:29.348013598Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:01:44.217159179Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":31,"history_lines":1,"events_offset":306,"events_lines":2,"console_offset":34,"console_lines":1}
+{"time":"2026-11-26T04:01:44.345266637Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:01:59.209607065Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":308,"events_lines":2}
+{"time":"2026-11-26T04:01:59.381717195Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:02:14.211137784Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":310,"events_lines":2}
+{"time":"2026-11-26T04:02:14.33164873Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:02:29.209901104Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":312,"events_lines":2}
+{"time":"2026-11-26T04:02:29.326383Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:02:44.209801166Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":314,"events_lines":2}
+{"time":"2026-11-26T04:02:44.329261666Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:02:59.209739461Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":32,"history_lines":1,"events_offset":316,"events_lines":2,"console_offset":35,"console_lines":1}
+{"time":"2026-11-26T04:02:59.340672348Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:03:14.209265043Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":318,"events_lines":2}
+{"time":"2026-11-26T04:03:14.328967672Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:03:29.209195295Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":320,"events_lines":2}
+{"time":"2026-11-26T04:03:29.363060426Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:03:44.20923025Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":322,"events_lines":2}
+{"time":"2026-11-26T04:03:44.369198489Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:03:59.210130072Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":324,"events_lines":2}
+{"time":"2026-11-26T04:03:59.352194254Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:04:14.209350384Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":33,"history_lines":1,"events_offset":326,"events_lines":2,"console_offset":36,"console_lines":1}
+{"time":"2026-11-26T04:04:14.380337499Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:04:29.210101749Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":328,"events_lines":2}
+{"time":"2026-11-26T04:04:29.330217458Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:04:44.209431998Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":330,"events_lines":2}
+{"time":"2026-11-26T04:04:44.335796161Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:04:59.210188445Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":332,"events_lines":2}
+{"time":"2026-11-26T04:04:59.330395045Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:05:14.210135279Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":334,"events_lines":2}
+{"time":"2026-11-26T04:05:14.341780636Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:05:29.210155165Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":34,"history_lines":1,"events_offset":336,"events_lines":2,"console_offset":37,"console_lines":1}
+{"time":"2026-11-26T04:05:29.349562404Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:05:44.209981158Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":338,"events_lines":2}
+{"time":"2026-11-26T04:05:44.337102933Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:05:59.209236339Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":340,"events_lines":2}
+{"time":"2026-11-26T04:05:59.334095698Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:06:14.209816315Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":342,"events_lines":2}
+{"time":"2026-11-26T04:06:14.337236135Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:06:29.21025361Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":344,"events_lines":2}
+{"time":"2026-11-26T04:06:29.333283794Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:06:44.209663356Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":35,"history_lines":1,"events_offset":346,"events_lines":2,"console_offset":38,"console_lines":1}
+{"time":"2026-11-26T04:06:44.34404923Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:06:59.210113309Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":348,"events_lines":2}
+{"time":"2026-11-26T04:06:59.342565079Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:07:14.210190796Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":350,"events_lines":2}
+{"time":"2026-11-26T04:07:14.34480147Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:07:29.211123485Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":352,"events_lines":2}
+{"time":"2026-11-26T04:07:29.358380032Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:07:44.210114694Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":354,"events_lines":2}
+{"time":"2026-11-26T04:07:44.324805076Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:07:59.212174882Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":36,"history_lines":1,"events_offset":356,"events_lines":2,"console_offset":39,"console_lines":1}
+{"time":"2026-11-26T04:07:59.36139183Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:08:14.209305717Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":358,"events_lines":2}
+{"time":"2026-11-26T04:08:14.353473035Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:08:29.210170972Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":360,"events_lines":2}
+{"time":"2026-11-26T04:08:29.347986331Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:08:44.211141246Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":362,"events_lines":2}
+{"time":"2026-11-26T04:08:44.343258221Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:08:59.210084457Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":37,"history_lines":1,"events_offset":364,"events_lines":2,"console_offset":40,"console_lines":1}
+{"time":"2026-11-26T04:08:59.331360003Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:09:14.210069974Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":366,"events_lines":2}
+{"time":"2026-11-26T04:09:14.328550687Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:09:29.209752814Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":368,"events_lines":2}
+{"time":"2026-11-26T04:09:29.332014794Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:09:44.209536412Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":370,"events_lines":2}
+{"time":"2026-11-26T04:09:44.361654368Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:09:59.210111724Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":372,"events_lines":2}
+{"time":"2026-11-26T04:09:59.323497318Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:10:14.209883797Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":38,"history_lines":1,"events_offset":374,"events_lines":2,"console_offset":41,"console_lines":1}
+{"time":"2026-11-26T04:10:14.331817107Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:10:29.209954826Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":376,"events_lines":2}
+{"time":"2026-11-26T04:10:29.32142411Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:10:44.210244573Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":378,"events_lines":2}
+{"time":"2026-11-26T04:10:44.328577467Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:10:59.209214807Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":380,"events_lines":2}
+{"time":"2026-11-26T04:10:59.329335293Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:11:14.209523437Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":382,"events_lines":2}
+{"time":"2026-11-26T04:11:14.321458737Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:11:29.209767089Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":39,"history_lines":1,"events_offset":384,"events_lines":2,"console_offset":42,"console_lines":1}
+{"time":"2026-11-26T04:11:29.334585647Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:11:44.210084804Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":386,"events_lines":2}
+{"time":"2026-11-26T04:11:44.340395795Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:11:59.209471979Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":388,"events_lines":2}
+{"time":"2026-11-26T04:11:59.337835131Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:12:14.209827474Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":390,"events_lines":2}
+{"time":"2026-11-26T04:12:14.34309854Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:12:29.209942322Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":392,"events_lines":2}
+{"time":"2026-11-26T04:12:29.332202895Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:12:44.210116672Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":40,"history_lines":1,"events_offset":394,"events_lines":2,"console_offset":43,"console_lines":1}
+{"time":"2026-11-26T04:12:44.320165196Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:12:59.210237238Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":396,"events_lines":2}
+{"time":"2026-11-26T04:12:59.334626892Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:13:14.209621628Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":398,"events_lines":2}
+{"time":"2026-11-26T04:13:14.341722909Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:13:29.210076376Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":400,"events_lines":2}
+{"time":"2026-11-26T04:13:29.3249355Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:13:44.210141495Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":402,"events_lines":2}
+{"time":"2026-11-26T04:13:44.334811658Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:13:59.209341986Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":41,"history_lines":1,"events_offset":404,"events_lines":2,"console_offset":44,"console_lines":1}
+{"time":"2026-11-26T04:13:59.324959401Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:14:14.212099684Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":406,"events_lines":2}
+{"time":"2026-11-26T04:14:14.350814136Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:14:29.209479286Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":408,"events_lines":2}
+{"time":"2026-11-26T04:14:29.324487753Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:14:44.210204694Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":410,"events_lines":2}
+{"time":"2026-11-26T04:14:44.330235709Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:14:59.210162949Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":42,"history_lines":1,"events_offset":412,"events_lines":2,"console_offset":45,"console_lines":1}
+{"time":"2026-11-26T04:14:59.397445188Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:15:14.209446275Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":414,"events_lines":2}
+{"time":"2026-11-26T04:15:14.353456537Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:15:29.209225923Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":416,"events_lines":2}
+{"time":"2026-11-26T04:15:29.384457704Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:15:44.211264794Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":418,"events_lines":2}
+{"time":"2026-11-26T04:15:44.326485207Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:15:59.209813019Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":420,"events_lines":2}
+{"time":"2026-11-26T04:15:59.332879774Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:16:14.209640851Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":43,"history_lines":1,"events_offset":422,"events_lines":2,"console_offset":46,"console_lines":1}
+{"time":"2026-11-26T04:16:14.545063577Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:16:29.211103221Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":424,"events_lines":2}
+{"time":"2026-11-26T04:16:29.340789658Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:16:44.210020191Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":426,"events_lines":2}
+{"time":"2026-11-26T04:16:44.338570332Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:16:59.210139073Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":428,"events_lines":2}
+{"time":"2026-11-26T04:16:59.358332631Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:17:14.209189555Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":430,"events_lines":2}
+{"time":"2026-11-26T04:17:14.482230383Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:17:29.210074336Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":44,"history_lines":1,"events_offset":432,"events_lines":2,"console_offset":47,"console_lines":2}
+{"time":"2026-11-26T04:17:29.413346077Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:17:44.209923142Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":434,"events_lines":2}
+{"time":"2026-11-26T04:17:44.42358627Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:17:59.210200469Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":436,"events_lines":2}
+{"time":"2026-11-26T04:17:59.338352906Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:18:14.209692925Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":438,"events_lines":2}
+{"time":"2026-11-26T04:18:14.404836999Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:18:29.209397792Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":440,"events_lines":2}
+{"time":"2026-11-26T04:18:29.435650845Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:18:44.211169975Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":45,"history_lines":1,"events_offset":442,"events_lines":2,"console_offset":49,"console_lines":1}
+{"time":"2026-11-26T04:18:44.392727775Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:18:59.20989666Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":444,"events_lines":2}
+{"time":"2026-11-26T04:18:59.356016284Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:19:14.209195022Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":446,"events_lines":2}
+{"time":"2026-11-26T04:19:14.460329684Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:19:29.210084101Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":448,"events_lines":2}
+{"time":"2026-11-26T04:19:29.336142505Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:19:44.209368768Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":450,"events_lines":2}
+{"time":"2026-11-26T04:19:44.368459233Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:19:59.209519039Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":452,"events_lines":2}
+{"time":"2026-11-26T04:19:59.381148658Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:20:14.209918327Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":46,"history_lines":1,"events_offset":454,"events_lines":2,"console_offset":50,"console_lines":1}
+{"time":"2026-11-26T04:20:14.428216409Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:20:29.211117784Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":456,"events_lines":2}
+{"time":"2026-11-26T04:20:29.403047977Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:20:44.21018081Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":458,"events_lines":2}
+{"time":"2026-11-26T04:20:44.441180822Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:20:59.209646681Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":460,"events_lines":2}
+{"time":"2026-11-26T04:20:59.408030018Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:21:14.210086765Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":462,"events_lines":2}
+{"time":"2026-11-26T04:21:14.415138676Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:21:29.211092881Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":464,"events_lines":2}
+{"time":"2026-11-26T04:21:29.398673142Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:21:44.210050774Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":47,"history_lines":1,"events_offset":466,"events_lines":2,"console_offset":51,"console_lines":1}
+{"time":"2026-11-26T04:21:44.358647944Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:21:59.210211897Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":468,"events_lines":2}
+{"time":"2026-11-26T04:21:59.390323611Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:22:14.20923299Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":470,"events_lines":2}
+{"time":"2026-11-26T04:22:14.378751478Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:22:29.210106859Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":472,"events_lines":2}
+{"time":"2026-11-26T04:22:29.423262744Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:22:44.209470968Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":474,"events_lines":2}
+{"time":"2026-11-26T04:22:44.352254218Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:22:59.210834903Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":48,"history_lines":1,"events_offset":476,"events_lines":2,"console_offset":52,"console_lines":1}
+{"time":"2026-11-26T04:22:59.335790128Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:23:14.209258755Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":478,"events_lines":2}
+{"time":"2026-11-26T04:23:14.369269894Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:23:29.209450221Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":480,"events_lines":2}
+{"time":"2026-11-26T04:23:29.411468864Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:23:44.209334412Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":482,"events_lines":2}
+{"time":"2026-11-26T04:23:44.360276147Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:23:59.209382393Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":484,"events_lines":2}
+{"time":"2026-11-26T04:23:59.378119067Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:24:14.211091884Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":486,"events_lines":2}
+{"time":"2026-11-26T04:24:14.358186663Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:24:28.455420292Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:24:29.209615136Z","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":49,"history_lines":2,"events_offset":488,"events_lines":1,"console_offset":53,"console_lines":12}
+{"time":"2026-11-26T04:24:29.321402127Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:24:43.45558933Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:24:44.209266765Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":489,"events_lines":1}
+{"time":"2026-11-26T04:24:44.352359153Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:24:58.455185085Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:24:59.20984186Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":490,"events_lines":1}
+{"time":"2026-11-26T04:24:59.374235149Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:25:13.454729115Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:25:14.210007585Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":491,"events_lines":1}
+{"time":"2026-11-26T04:25:14.428203491Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:25:28.455270839Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:25:29.210066857Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":492,"events_lines":1}
+{"time":"2026-11-26T04:25:29.47975748Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:25:43.454661814Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:25:44.210134391Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":493,"events_lines":1}
+{"time":"2026-11-26T04:25:44.315208966Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:25:58.454935498Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:25:59.21003662Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":494,"events_lines":1}
+{"time":"2026-11-26T04:25:59.376030408Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:26:13.454998141Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:26:14.209710939Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":495,"events_lines":1}
+{"time":"2026-11-26T04:26:14.333036825Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:26:28.45452607Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:26:29.210076Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":496,"events_lines":1}
+{"time":"2026-11-26T04:26:29.345877709Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:26:43.455443386Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:26:44.209543886Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":497,"events_lines":1}
+{"time":"2026-11-26T04:26:44.380194455Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:26:58.455021881Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:26:59.209727721Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":498,"events_lines":1}
+{"time":"2026-11-26T04:26:59.326009421Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:27:13.455597493Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:27:14.210092872Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":499,"events_lines":1}
+{"time":"2026-11-26T04:27:14.320350749Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:27:28.457018363Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:27:29.211093287Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":500,"events_lines":1}
+{"time":"2026-11-26T04:27:29.370159227Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:27:43.45500731Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:27:44.210144758Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":501,"events_lines":1}
+{"time":"2026-11-26T04:27:44.333603591Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:27:58.457914112Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:27:59.209786151Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":502,"events_lines":1}
+{"time":"2026-11-26T04:27:59.373133957Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:28:13.455197483Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:28:14.209471996Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":503,"events_lines":1}
+{"time":"2026-11-26T04:28:14.315949613Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:28:28.457457575Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:28:29.210118462Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":504,"events_lines":1}
+{"time":"2026-11-26T04:28:29.394077237Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:28:43.454788382Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:28:44.209506774Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":505,"events_lines":1}
+{"time":"2026-11-26T04:28:44.317658908Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:28:58.457758003Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:28:59.209458381Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":506,"events_lines":1}
+{"time":"2026-11-26T04:28:59.324782545Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:29:13.457724763Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:29:14.209224937Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":507,"events_lines":1}
+{"time":"2026-11-26T04:29:14.348197522Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:29:28.455860545Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:29:29.211094331Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":508,"events_lines":1}
+{"time":"2026-11-26T04:29:29.415094288Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:29:43.454647996Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:29:44.210125346Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":509,"events_lines":1}
+{"time":"2026-11-26T04:29:44.360429242Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:29:58.455678802Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:29:59.209473041Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":510,"events_lines":1}
+{"time":"2026-11-26T04:29:59.339313306Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:30:13.455189311Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:30:14.210403199Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":511,"events_lines":1}
+{"time":"2026-11-26T04:30:14.403186426Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:30:28.457949882Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:30:29.209212895Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":512,"events_lines":1}
+{"time":"2026-11-26T04:30:29.361699778Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:30:43.454617377Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:30:44.209664936Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":513,"events_lines":1}
+{"time":"2026-11-26T04:30:44.394235478Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:30:58.455325055Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:30:59.210023251Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":514,"events_lines":1}
+{"time":"2026-11-26T04:30:59.362996576Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:31:13.459548805Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:31:14.209205381Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":515,"events_lines":1}
+{"time":"2026-11-26T04:31:14.380955436Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:31:28.454712407Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:31:29.211087874Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":516,"events_lines":1}
+{"time":"2026-11-26T04:31:29.343942922Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:31:43.454843955Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:31:44.210272099Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":517,"events_lines":1}
+{"time":"2026-11-26T04:31:44.333252914Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:31:58.454788711Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:31:59.209503278Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":518,"events_lines":1}
+{"time":"2026-11-26T04:31:59.334743498Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:32:13.455348162Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:32:14.21002706Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":519,"events_lines":1}
+{"time":"2026-11-26T04:32:14.313737768Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:32:28.45455709Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:32:29.209207121Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":520,"events_lines":1}
+{"time":"2026-11-26T04:32:29.373169801Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:32:43.454843341Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:32:44.210121478Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":521,"events_lines":1}
+{"time":"2026-11-26T04:32:44.334206672Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:32:58.455778821Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:32:59.210328843Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":522,"events_lines":1}
+{"time":"2026-11-26T04:32:59.388121533Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:33:13.455853009Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:33:14.210338063Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":523,"events_lines":1}
+{"time":"2026-11-26T04:33:14.323827421Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:33:28.454637256Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:33:29.209295386Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":524,"events_lines":1}
+{"time":"2026-11-26T04:33:29.342526375Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:33:43.461605319Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:33:44.209481266Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":525,"events_lines":1}
+{"time":"2026-11-26T04:33:44.382339521Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:33:58.459619864Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:33:59.210110739Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":526,"events_lines":1}
+{"time":"2026-11-26T04:33:59.39432262Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:34:13.455717131Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:34:14.209701277Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":527,"events_lines":1}
+{"time":"2026-11-26T04:34:14.384997958Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:34:28.454563669Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:34:29.20978781Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":528,"events_lines":1}
+{"time":"2026-11-26T04:34:29.358454176Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:34:43.454568533Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:34:44.210035444Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":529,"events_lines":1}
+{"time":"2026-11-26T04:34:44.352076055Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:34:58.456764242Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:34:59.210083273Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":530,"events_lines":1}
+{"time":"2026-11-26T04:34:59.320654083Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:35:13.455364834Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:35:14.210084737Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":531,"events_lines":1}
+{"time":"2026-11-26T04:35:14.448545186Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:35:28.455719249Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:35:29.210253301Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":532,"events_lines":1}
+{"time":"2026-11-26T04:35:29.367082769Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:35:43.454895598Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:35:44.2098272Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":533,"events_lines":1}
+{"time":"2026-11-26T04:35:44.331541801Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:35:58.45555595Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:35:59.209723892Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":534,"events_lines":1}
+{"time":"2026-11-26T04:35:59.333789977Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:36:13.455503399Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:36:14.209876895Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":535,"events_lines":1}
+{"time":"2026-11-26T04:36:14.39824269Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:36:28.455351452Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:36:29.211099827Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":536,"events_lines":1}
+{"time":"2026-11-26T04:36:29.330697333Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:36:43.454529459Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:36:44.210002769Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":537,"events_lines":1}
+{"time":"2026-11-26T04:36:44.37672654Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:36:58.457345179Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:36:59.209780071Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":538,"events_lines":1}
+{"time":"2026-11-26T04:36:59.405153117Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:37:13.454772599Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:37:14.21061839Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":539,"events_lines":1}
+{"time":"2026-11-26T04:37:14.386420962Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:37:28.457932373Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:37:29.209180408Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":540,"events_lines":1}
+{"time":"2026-11-26T04:37:29.344317014Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:37:43.459675292Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:37:44.210054043Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":541,"events_lines":1}
+{"time":"2026-11-26T04:37:44.379177856Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:37:58.454518772Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:37:59.20983564Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":542,"events_lines":1}
+{"time":"2026-11-26T04:37:59.397908667Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:38:13.454750355Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:38:14.210078436Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":543,"events_lines":1}
+{"time":"2026-11-26T04:38:14.381737005Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:38:28.457473995Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:38:29.211087042Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":544,"events_lines":1}
+{"time":"2026-11-26T04:38:29.365316387Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:38:43.454764387Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:38:44.209416261Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":545,"events_lines":1}
+{"time":"2026-11-26T04:38:44.407272019Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:38:58.457947634Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:38:59.210100624Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":546,"events_lines":1}
+{"time":"2026-11-26T04:38:59.398726306Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:39:13.45502777Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:39:14.210143763Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":547,"events_lines":1}
+{"time":"2026-11-26T04:39:14.431429649Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:39:28.456769718Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:39:29.210048162Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":548,"events_lines":1}
+{"time":"2026-11-26T04:39:29.402749175Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:39:43.455306833Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:39:44.209916887Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":549,"events_lines":1}
+{"time":"2026-11-26T04:39:44.344193489Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:39:58.454814987Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:39:59.209271585Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":550,"events_lines":1}
+{"time":"2026-11-26T04:39:59.371231994Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:40:13.459621302Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:40:14.209339747Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":551,"events_lines":1}
+{"time":"2026-11-26T04:40:14.366326955Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:40:28.456769994Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:40:29.210040516Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":552,"events_lines":1}
+{"time":"2026-11-26T04:40:29.384494632Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:40:43.456898887Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:40:44.210015546Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":553,"events_lines":1}
+{"time":"2026-11-26T04:40:44.350494825Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:40:58.457405447Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:40:59.209336733Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":554,"events_lines":1}
+{"time":"2026-11-26T04:40:59.402231764Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:41:13.455534887Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:41:14.209956077Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":555,"events_lines":1}
+{"time":"2026-11-26T04:41:14.428283766Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:41:28.457683544Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:41:29.209483422Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":556,"events_lines":1}
+{"time":"2026-11-26T04:41:29.401776007Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:41:43.454847143Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:41:44.210100347Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":557,"events_lines":1}
+{"time":"2026-11-26T04:41:44.456422399Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:41:58.455468393Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:41:59.210035098Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":558,"events_lines":1}
+{"time":"2026-11-26T04:41:59.361043637Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:42:13.454805953Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:42:14.209182721Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":559,"events_lines":1}
+{"time":"2026-11-26T04:42:14.338329556Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:42:28.454765889Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:42:29.209336862Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":560,"events_lines":1}
+{"time":"2026-11-26T04:42:29.410403691Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:42:43.455526482Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:42:44.209943508Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":561,"events_lines":1}
+{"time":"2026-11-26T04:42:44.414110733Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:42:58.458703542Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:42:59.212094236Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":562,"events_lines":1}
+{"time":"2026-11-26T04:42:59.334093143Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:43:13.458960575Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:43:14.209400823Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":563,"events_lines":1}
+{"time":"2026-11-26T04:43:14.417334116Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:43:28.460653128Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:43:29.21013536Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":564,"events_lines":1}
+{"time":"2026-11-26T04:43:29.403308735Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:43:43.457018411Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:43:44.209342725Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":565,"events_lines":1}
+{"time":"2026-11-26T04:43:44.482266804Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:43:58.454624124Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:43:59.209311999Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":566,"events_lines":1}
+{"time":"2026-11-26T04:43:59.368179868Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:44:13.455700023Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:44:14.209861383Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":567,"events_lines":1}
+{"time":"2026-11-26T04:44:14.417766552Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:44:28.457473982Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:44:29.210108271Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":568,"events_lines":1}
+{"time":"2026-11-26T04:44:29.372490691Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:44:43.457704376Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:44:44.210926679Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":569,"events_lines":1}
+{"time":"2026-11-26T04:44:44.443184404Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:44:58.454807092Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:44:59.210156495Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":570,"events_lines":1}
+{"time":"2026-11-26T04:44:59.352593238Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:45:13.454886733Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:45:14.209531014Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":571,"events_lines":1}
+{"time":"2026-11-26T04:45:14.342548671Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:45:28.455505767Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:45:29.209511957Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":572,"events_lines":1}
+{"time":"2026-11-26T04:45:29.332599856Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:45:43.455261841Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:45:44.211063534Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":573,"events_lines":1}
+{"time":"2026-11-26T04:45:44.47138293Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:45:58.454895033Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:45:59.20983972Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":574,"events_lines":1}
+{"time":"2026-11-26T04:45:59.430594338Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:46:13.455660795Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:46:14.209173676Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":575,"events_lines":1}
+{"time":"2026-11-26T04:46:14.370857202Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:46:28.455519865Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:46:29.209768405Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":576,"events_lines":1}
+{"time":"2026-11-26T04:46:29.365029452Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:46:43.456586515Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:46:44.210221709Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":577,"events_lines":1}
+{"time":"2026-11-26T04:46:44.335487902Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:46:58.455497775Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:46:59.209471903Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":578,"events_lines":1}
+{"time":"2026-11-26T04:46:59.401717149Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:47:13.457349307Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:47:14.210029635Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":579,"events_lines":1}
+{"time":"2026-11-26T04:47:14.421384569Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:47:28.459640467Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:47:29.209815193Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":580,"events_lines":1}
+{"time":"2026-11-26T04:47:29.331896003Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:47:43.457544794Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:47:44.209272381Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":581,"events_lines":1}
+{"time":"2026-11-26T04:47:44.350214977Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:47:58.459667678Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:47:59.211095564Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":582,"events_lines":1}
+{"time":"2026-11-26T04:47:59.386652875Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:48:13.45486564Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:48:14.212046256Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":583,"events_lines":1}
+{"time":"2026-11-26T04:48:14.354237335Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:48:28.458674886Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:48:29.210071547Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":584,"events_lines":1}
+{"time":"2026-11-26T04:48:29.325380489Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:48:43.455137847Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:48:44.213148843Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":585,"events_lines":1}
+{"time":"2026-11-26T04:48:44.383653305Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:48:58.457201513Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:48:59.209676537Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":586,"events_lines":1}
+{"time":"2026-11-26T04:48:59.321145546Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:49:13.454969514Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:49:14.210170232Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":587,"events_lines":1}
+{"time":"2026-11-26T04:49:14.387768678Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:49:28.455508106Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:49:29.209455751Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":588,"events_lines":1}
+{"time":"2026-11-26T04:49:29.320190547Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:49:43.454872436Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:49:44.209233341Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":589,"events_lines":1}
+{"time":"2026-11-26T04:49:44.401920794Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:49:58.455510239Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:49:59.209557022Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":590,"events_lines":1}
+{"time":"2026-11-26T04:49:59.317392454Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:50:13.454530884Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:50:14.209743899Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":591,"events_lines":1}
+{"time":"2026-11-26T04:50:14.323240824Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:50:28.455435265Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:50:29.209329569Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":592,"events_lines":1}
+{"time":"2026-11-26T04:50:29.393325743Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:50:43.458461069Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:50:44.209689505Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":593,"events_lines":1}
+{"time":"2026-11-26T04:50:44.40115415Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:50:58.463668396Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:50:59.209391515Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":594,"events_lines":1}
+{"time":"2026-11-26T04:50:59.335267801Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:51:13.455567119Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:51:14.210001236Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":595,"events_lines":1}
+{"time":"2026-11-26T04:51:14.344330756Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:51:28.454739882Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:51:29.209238728Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":596,"events_lines":1}
+{"time":"2026-11-26T04:51:29.35167647Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:51:43.454895294Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:51:44.210120609Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":597,"events_lines":1}
+{"time":"2026-11-26T04:51:44.366931352Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:51:58.455518797Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:51:59.209207492Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":598,"events_lines":1}
+{"time":"2026-11-26T04:51:59.348068535Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:52:13.454811553Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:52:14.209190091Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":599,"events_lines":1}
+{"time":"2026-11-26T04:52:14.329202673Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:52:28.455666419Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:52:29.210080837Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":600,"events_lines":1}
+{"time":"2026-11-26T04:52:29.377459655Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:52:43.456694657Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:52:44.209818899Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":601,"events_lines":1}
+{"time":"2026-11-26T04:52:44.334176657Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:52:58.455379783Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:52:59.209634441Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":602,"events_lines":1}
+{"time":"2026-11-26T04:52:59.392599095Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:53:13.454798994Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:53:14.209478775Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":603,"events_lines":1}
+{"time":"2026-11-26T04:53:14.353412619Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:53:28.455277271Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:53:29.211093304Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":604,"events_lines":1}
+{"time":"2026-11-26T04:53:29.443434213Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:53:43.455053217Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:53:44.2092074Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":605,"events_lines":1}
+{"time":"2026-11-26T04:53:44.38588345Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:53:58.454539456Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:53:59.210242275Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":606,"events_lines":1}
+{"time":"2026-11-26T04:53:59.491532169Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:54:13.45751541Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:54:14.211101785Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":607,"events_lines":1}
+{"time":"2026-11-26T04:54:14.393919782Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:54:28.454964856Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:54:29.212260131Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":608,"events_lines":1}
+{"time":"2026-11-26T04:54:29.354247616Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:54:43.456511931Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:54:44.209235435Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":609,"events_lines":1}
+{"time":"2026-11-26T04:54:44.419244233Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:54:58.4597444Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:54:59.209271062Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":610,"events_lines":1}
+{"time":"2026-11-26T04:54:59.377397316Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:55:13.456731025Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:55:14.213125466Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":611,"events_lines":1}
+{"time":"2026-11-26T04:55:14.561260336Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:55:28.454907634Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:55:29.210075848Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":612,"events_lines":1}
+{"time":"2026-11-26T04:55:29.51120903Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:55:43.457889933Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:55:44.210072462Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":613,"events_lines":1}
+{"time":"2026-11-26T04:55:44.447009058Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:55:58.454703189Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:55:59.209737173Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":614,"events_lines":1}
+{"time":"2026-11-26T04:55:59.372378632Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:56:13.455916963Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:56:14.209983259Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":615,"events_lines":1}
+{"time":"2026-11-26T04:56:14.409668672Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:56:28.455176979Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:56:29.209723639Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":616,"events_lines":1}
+{"time":"2026-11-26T04:56:29.487273557Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:56:43.457739042Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:56:44.209883428Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":617,"events_lines":1}
+{"time":"2026-11-26T04:56:44.427692334Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:56:58.45504259Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:56:59.210160124Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":618,"events_lines":1}
+{"time":"2026-11-26T04:56:59.351050731Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:57:13.454577502Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:57:14.209471062Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":619,"events_lines":1}
+{"time":"2026-11-26T04:57:14.407665484Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:57:28.455415177Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:57:29.211131846Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":620,"events_lines":1}
+{"time":"2026-11-26T04:57:29.442240924Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:57:43.456633575Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:57:44.210224313Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":621,"events_lines":1}
+{"time":"2026-11-26T04:57:44.504754432Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:57:58.454684429Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:57:59.209213658Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":622,"events_lines":1}
+{"time":"2026-11-26T04:57:59.421547563Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:58:13.455022435Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:58:14.209518664Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":623,"events_lines":1}
+{"time":"2026-11-26T04:58:14.379782091Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:58:28.455328884Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:58:29.2101017Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":624,"events_lines":1}
+{"time":"2026-11-26T04:58:29.382818928Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:58:43.454880443Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:58:44.212292734Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":625,"events_lines":1}
+{"time":"2026-11-26T04:58:44.384321353Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:58:58.45515817Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:58:59.209524111Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":626,"events_lines":1}
+{"time":"2026-11-26T04:58:59.3978622Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:59:13.454848074Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:59:14.209386744Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":627,"events_lines":1}
+{"time":"2026-11-26T04:59:14.308277498Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:59:28.456715765Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:59:29.210033499Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":628,"events_lines":1}
+{"time":"2026-11-26T04:59:29.428510961Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:59:43.471343089Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:59:44.210208007Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":629,"events_lines":1}
+{"time":"2026-11-26T04:59:44.478761143Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T04:59:58.454928565Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T04:59:59.211091762Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":630,"events_lines":1}
+{"time":"2026-11-26T04:59:59.48212686Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:00:13.455598145Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:00:14.209254194Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":631,"events_lines":1}
+{"time":"2026-11-26T05:00:14.34173215Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:00:28.45663757Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:00:29.209925242Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":632,"events_lines":1}
+{"time":"2026-11-26T05:00:29.45092282Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:00:43.455213909Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:00:44.210220704Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":633,"events_lines":1}
+{"time":"2026-11-26T05:00:44.528269923Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:00:58.455030931Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:00:59.209844848Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":634,"events_lines":1}
+{"time":"2026-11-26T05:00:59.384187402Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:01:13.455522493Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:01:14.209791512Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":635,"events_lines":1}
+{"time":"2026-11-26T05:01:14.44577376Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:01:28.457572294Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:01:29.209401735Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":636,"events_lines":1}
+{"time":"2026-11-26T05:01:29.506544421Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:01:43.455033777Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:01:44.209483293Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":637,"events_lines":1}
+{"time":"2026-11-26T05:01:44.340567146Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:01:58.455797354Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:01:59.210154055Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":638,"events_lines":1}
+{"time":"2026-11-26T05:01:59.470301642Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:02:13.455571033Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:02:14.210004298Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":639,"events_lines":1}
+{"time":"2026-11-26T05:02:14.362162632Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:02:28.4549868Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:02:29.209346013Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":640,"events_lines":1}
+{"time":"2026-11-26T05:02:29.441621709Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:02:43.454995111Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:02:44.210095304Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":641,"events_lines":1}
+{"time":"2026-11-26T05:02:44.448265899Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:02:58.454630907Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:02:59.209452282Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":642,"events_lines":1}
+{"time":"2026-11-26T05:02:59.3822619Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:03:13.454823022Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:03:14.209258237Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":643,"events_lines":1}
+{"time":"2026-11-26T05:03:14.483870736Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:03:28.462275979Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:03:29.210237459Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":644,"events_lines":1}
+{"time":"2026-11-26T05:03:29.397829327Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:03:43.454742484Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:03:44.209239508Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":645,"events_lines":1}
+{"time":"2026-11-26T05:03:44.57217841Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:03:58.455035971Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:03:59.209476481Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":646,"events_lines":1}
+{"time":"2026-11-26T05:03:59.547728528Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:04:13.455258845Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:04:14.209327487Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":647,"events_lines":1}
+{"time":"2026-11-26T05:04:14.444561081Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:04:28.459629838Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:04:29.209732936Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":648,"events_lines":1}
+{"time":"2026-11-26T05:04:29.500934891Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:04:43.454982499Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:04:44.209250131Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":649,"events_lines":1}
+{"time":"2026-11-26T05:04:44.464057781Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:04:58.454709255Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:04:59.209428478Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":650,"events_lines":1}
+{"time":"2026-11-26T05:04:59.482259309Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:05:13.455441285Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:05:14.209212498Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":651,"events_lines":1}
+{"time":"2026-11-26T05:05:14.360934973Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:05:28.455703143Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:05:29.209851971Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":652,"events_lines":1}
+{"time":"2026-11-26T05:05:29.614954443Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:05:43.4551493Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:05:44.209500177Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":653,"events_lines":1}
+{"time":"2026-11-26T05:05:44.590208047Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:05:58.481038356Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:05:59.210090453Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":654,"events_lines":1}
+{"time":"2026-11-26T05:05:59.560259999Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:06:13.454553387Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:06:14.209854335Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":655,"events_lines":1}
+{"time":"2026-11-26T05:06:14.389081723Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:06:28.474737242Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:06:29.211077265Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":656,"events_lines":1}
+{"time":"2026-11-26T05:06:29.478057102Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:06:43.454585589Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:06:44.218079401Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":657,"events_lines":1}
+{"time":"2026-11-26T05:06:44.53388481Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:06:58.455035772Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:06:59.209519443Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":658,"events_lines":1}
+{"time":"2026-11-26T05:06:59.560745198Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:07:13.454681466Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:07:14.209205334Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":659,"events_lines":1}
+{"time":"2026-11-26T05:07:14.444614948Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:07:28.457847902Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:07:29.209687819Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":660,"events_lines":1}
+{"time":"2026-11-26T05:07:29.336780047Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:07:43.454614523Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:07:44.211112806Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":661,"events_lines":1}
+{"time":"2026-11-26T05:07:44.434196734Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:07:58.454938008Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:07:59.209260397Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":662,"events_lines":1}
+{"time":"2026-11-26T05:07:59.454987096Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:08:13.455686451Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:08:14.209211264Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":663,"events_lines":1}
+{"time":"2026-11-26T05:08:14.436772063Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:08:28.454553497Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:08:29.211116325Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":664,"events_lines":1}
+{"time":"2026-11-26T05:08:29.467555643Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:08:43.455755992Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:08:44.209826677Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":665,"events_lines":1}
+{"time":"2026-11-26T05:08:44.403200306Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:08:58.458219507Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:08:59.211113987Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":666,"events_lines":1}
+{"time":"2026-11-26T05:08:59.60019519Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:09:13.454875627Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:09:14.210084208Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":667,"events_lines":1}
+{"time":"2026-11-26T05:09:14.55572775Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:09:28.458597315Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:09:29.21002885Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":668,"events_lines":1}
+{"time":"2026-11-26T05:09:29.496282053Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:09:43.454543423Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:09:44.209345462Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":669,"events_lines":1}
+{"time":"2026-11-26T05:09:44.491886704Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:09:58.455470134Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:09:59.20946738Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":670,"events_lines":1}
+{"time":"2026-11-26T05:09:59.56653832Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:10:13.455529411Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:10:14.209373016Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":671,"events_lines":1}
+{"time":"2026-11-26T05:10:14.476754449Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:10:28.454796485Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:10:29.210255416Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":672,"events_lines":1}
+{"time":"2026-11-26T05:10:29.620944576Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:10:43.454707297Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:10:44.210193446Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":673,"events_lines":1}
+{"time":"2026-11-26T05:10:44.601313332Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:10:58.454792164Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:10:59.210210184Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":674,"events_lines":1}
+{"time":"2026-11-26T05:10:59.436931783Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:11:13.454923466Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:11:14.210102812Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":675,"events_lines":1}
+{"time":"2026-11-26T05:11:14.513182891Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:11:28.467057995Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:11:29.209244426Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":676,"events_lines":1}
+{"time":"2026-11-26T05:11:29.55922587Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:11:43.454838486Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:11:44.211068387Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":677,"events_lines":1}
+{"time":"2026-11-26T05:11:44.533348788Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:11:58.455543936Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:11:59.213065445Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":678,"events_lines":1}
+{"time":"2026-11-26T05:11:59.592110777Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:12:13.454769869Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:12:14.209408697Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":679,"events_lines":1}
+{"time":"2026-11-26T05:12:14.550227142Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:12:28.455885327Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:12:29.209662898Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":680,"events_lines":1}
+{"time":"2026-11-26T05:12:29.669300171Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:12:43.457064694Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:12:44.21024417Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":681,"events_lines":1}
+{"time":"2026-11-26T05:12:44.660580817Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:12:58.457265955Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:12:59.2096263Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":682,"events_lines":1}
+{"time":"2026-11-26T05:12:59.484668071Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:13:13.454584355Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:13:14.209923Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":683,"events_lines":1}
+{"time":"2026-11-26T05:13:14.515831949Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:13:28.45722069Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:13:29.210216027Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":684,"events_lines":1}
+{"time":"2026-11-26T05:13:29.508522072Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:13:43.454644878Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:13:44.209203513Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":685,"events_lines":1}
+{"time":"2026-11-26T05:13:44.610006587Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:13:58.458805675Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:13:59.20944259Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":686,"events_lines":1}
+{"time":"2026-11-26T05:13:59.500549456Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:14:13.458785364Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:14:14.20932271Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":687,"events_lines":1}
+{"time":"2026-11-26T05:14:14.556410275Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:14:28.46346779Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:14:29.210075026Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":688,"events_lines":1}
+{"time":"2026-11-26T05:14:29.457604239Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:14:43.454776106Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:14:44.212044553Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":689,"events_lines":1}
+{"time":"2026-11-26T05:14:44.732024036Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:14:58.454974785Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:14:59.211040243Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":690,"events_lines":1}
+{"time":"2026-11-26T05:14:59.618200236Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:15:13.456754645Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:15:14.209678715Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":691,"events_lines":1}
+{"time":"2026-11-26T05:15:14.558270215Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:15:28.459932896Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:15:29.210015935Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":692,"events_lines":1}
+{"time":"2026-11-26T05:15:29.548939914Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:15:43.455062786Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:15:44.209611743Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":693,"events_lines":1}
+{"time":"2026-11-26T05:15:44.615035529Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:15:58.455161068Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:15:59.210110497Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":694,"events_lines":1}
+{"time":"2026-11-26T05:15:59.609237587Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:16:13.457669034Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:16:14.210100284Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":695,"events_lines":1}
+{"time":"2026-11-26T05:16:14.582254145Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:16:28.45451706Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:16:29.210048834Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":696,"events_lines":1}
+{"time":"2026-11-26T05:16:29.504794236Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:16:43.455635977Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:16:44.210199193Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":697,"events_lines":1}
+{"time":"2026-11-26T05:16:44.627016394Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-26T05:16:58.455288684Z","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-11-26T05:16:59.210167556Z","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":698,"events_lines":1}
+{"time":"2026-11-26T05:16:59.545291169Z","level":"INFO","msg":"filestream: request sent","status":"200 OK"}

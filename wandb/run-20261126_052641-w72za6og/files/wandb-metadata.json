@@ -1,0 +1,39 @@
+{
+  "os":  "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python":  "CPython 3.13.16",
+  "startedAt":  "2026-11-26T05:26:41.617597Z",
+  "args":  [
+    "--name=CS25M501_No_Compression"
+  ],
+  "program":  "/content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2/main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "email":  "cs25m501@smail.iitm.ac.in",
+  "root":  "/content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2",
+  "host":  "dfca685d9b72",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  1,
+  "cpu_count_logical":  2,
+  "gpu":  "Tesla T4",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "120942624768",
+      "used":  "380551168"
+    }
+  },
+  "memory":  {
+    "total":  "13605818368"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Tesla T4",
+      "memoryTotal":  "16106127360",
+      "cudaCores":  2560,
+      "architecture":  "Turing",
+      "uuid":  "GPU-48c35699-8cd3-316b-493d-73aee72017ac"
+    }
+  ],
+  "cudaVersion":  "13.0",
+  "writerId":  "7fzcl4tgc1xjqqdn7aw00s6akgzq3j0s"
+}
