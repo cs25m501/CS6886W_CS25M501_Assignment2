@@ -1,6 +1,13 @@
+"""
+===========================================================
+ File:        model.py
+
+ Description: MobileNetV2 model implementation with weight initialisation
+===========================================================
+"""
+
 import torch
 import torch.nn as nn
-
 
 class ConvBNReLU(nn.Sequential):
     def __init__(self, in_channels, out_channels,

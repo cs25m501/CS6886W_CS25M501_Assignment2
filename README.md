@@ -37,6 +37,10 @@ Install dependencies:
 pip install torch torchvision numpy pandas
 ```
 
+### Seed Configuration
+
+A fixed seed of 42 was used for Python, NumPy, and PyTorch, with deterministic CUDA and DataLoader worker initialization enabled to ensure reproducible experimental results.
+
 ---
 
 ## Running Experiments
@@ -76,3 +80,9 @@ python main.py --name="CS25M501_PruneQuant_iter_P0.9_W4_A4" --pruneQuant --prune
 
 python main.py --name="CS25M501_PruneQuant_iter_P0.9_W2_A2" --pruneQuant --pruneIterative --prune_ratio=0.9 --weight_quant_bits=2 --activation_quant_bits=2
 ```
+
+### Load from Trained Model
+
+```bash
+python main.py --name="CS25M501_PruneQuant_P0.9_W8_A8" ---load_trained_model
+'''

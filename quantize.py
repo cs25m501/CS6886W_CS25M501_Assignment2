@@ -282,7 +282,8 @@ def model_size_bytes_fp32(model, sample_input):
 
     Returns:
         weight size and activation size 
-    """        weight_bytes = 0
+    """        
+    weight_bytes = 0
     activation_bytes = 0
 
     # ----------------------------

@@ -1,0 +1,46 @@
+{
+  "os":  "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python":  "CPython 3.13.16",
+  "startedAt":  "2026-11-28T00:13:23.322422Z",
+  "args":  [
+    "--name=CS25M501_pruning_P0.9_test",
+    "--pruning",
+    "--prune_ratio=0.9",
+    "--epochs=10"
+  ],
+  "program":  "/content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2/main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "git":  {
+    "remote":  "https://github.com/cs25m501/CS6886W_CS25M501_Assignment2.git",
+    "commit":  "d887ae200dc164689f3a2e6dd7580c208e94225b"
+  },
+  "email":  "cs25m501@smail.iitm.ac.in",
+  "root":  "/content/drive/.shortcut-targets-by-id/1guiYnx3hkeeKnU-wsFeWIWU2dgq6fvkj/DeepLearning/Assignment_2",
+  "host":  "0bf66401e103",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  1,
+  "cpu_count_logical":  2,
+  "gpu":  "Tesla T4",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "120942624768",
+      "used":  "326348800"
+    }
+  },
+  "memory":  {
+    "total":  "13605818368"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Tesla T4",
+      "memoryTotal":  "16106127360",
+      "cudaCores":  2560,
+      "architecture":  "Turing",
+      "uuid":  "GPU-dc86b91d-bcea-4783-7cfd-99adbf35ce4d"
+    }
+  ],
+  "cudaVersion":  "13.0",
+  "writerId":  "yqkgh69901gbda0i19cd5w0x3yw1lf5j"
+}
